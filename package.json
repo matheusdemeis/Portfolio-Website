@@ -10,12 +10,13 @@
     "lint": "eslint . --max-warnings 0",
     "typecheck": "tsc --noEmit",
     "typecheck:config": "tsc --project tsconfig.node.json --noEmit",
-    "test": "playwright test",
+    "test": "npm run test:unit && playwright test",
     "test:chromium": "playwright test --project=chromium",
     "images": "node scripts/optimize-images.mjs",
     "typecheck:qa": "tsc --project tsconfig.qa.json --noEmit",
     "check:stack": "node scripts/check-stack.mjs",
-    "check": "npm run lint && npm run typecheck && npm run typecheck:config && npm run typecheck:qa && npm run check:stack && npm run build"
+    "check": "npm run lint && npm run typecheck && npm run typecheck:config && npm run typecheck:qa && npm run check:stack && npm run build",
+    "test:unit": "playwright test --config playwright.unit.config.ts"
   },
   "dependencies": {
     "react": "^18.2.0",

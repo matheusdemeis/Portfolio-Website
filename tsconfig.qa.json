@@ -9,7 +9,7 @@
   "include": [
     "tests/**/*.ts",
     "tests/**/*.tsx",
-    "playwright.config.ts"
+    "playwright*.config.ts"
   ],
   "references": []
 }
