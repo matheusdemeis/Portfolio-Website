@@ -28,4 +28,3 @@ export const createGameStore = () => createStore<GameState>((set, get) => ({
   toggleDebug: () => set(state => ({ debug: !state.debug })),
   publish: telemetry => set({ telemetry }),
 }));
-export const gameStore = createGameStore();
