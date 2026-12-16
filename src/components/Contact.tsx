@@ -1,5 +1,5 @@
 import { ArrowUpRight } from 'lucide-react';
-import { socialLinks } from '../data/socialLinks';
+import { socialLinks } from '../content/socialLinks';
 import Section from './Section';
 
 export default function Contact() {

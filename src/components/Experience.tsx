@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react';
-import type { ExperienceItem } from '../types';
+import type { ExperienceItem } from '../content/types';
 
 interface ExperienceProps {
   items: ExperienceItem[];

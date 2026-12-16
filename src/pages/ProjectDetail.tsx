@@ -2,7 +2,7 @@ import { useParams } from 'react-router-dom';
 import VibePlayCaseStudy from '../components/VibePlayCaseStudy';
 import TandemCaseStudy from '../components/TandemCaseStudy';
 import InsurFlowCaseStudy from '../components/InsurFlowCaseStudy';
-import { projects } from '../data/projects';
+import { projects } from '../content/projects';
 import NotFound from './NotFound';
 
 export default function ProjectDetail() {

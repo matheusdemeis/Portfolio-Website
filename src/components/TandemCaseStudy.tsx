@@ -1,7 +1,7 @@
-import type { Project } from '../types';
+import type { Project } from '../content/types';
 import ProjectMedia from './ProjectMedia';
 import { StudyChapter as Chapter, StudyClosing, StudyDecisions, StudyLink, StudyMetadata, StudyNavigation, StudyTopbar } from './CaseStudyParts';
-import { tandemChapters, tandemDecisions, tandemJourney } from '../data/tandemCaseStudy';
+import { tandemChapters, tandemDecisions, tandemJourney } from '../content/tandemCaseStudy';
 
 export default function TandemCaseStudy({ project }: { project: Project }) {
   return <article className="vibe-study team-study tandem-study">

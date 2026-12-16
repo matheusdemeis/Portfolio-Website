@@ -1,7 +1,7 @@
 import { ArrowUpRight, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { featuredProjects } from '../data/featuredProjects';
-import type { Project } from '../types';
+import { featuredProjects } from '../content/featuredProjects';
+import type { Project } from '../content/types';
 import ProjectMedia from './ProjectMedia';
 
 export default function ProjectsCompact({ projects }: { projects: Project[] }) {

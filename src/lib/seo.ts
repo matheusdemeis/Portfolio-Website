@@ -1,4 +1,4 @@
-import pages from '../data/seo.json';
+import pages from '../content/seo.json';
 
 export const siteUrl = 'https://www.matheusdemeis.com';
 export function pageMetadata(pathname: string) {

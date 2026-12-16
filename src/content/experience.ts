@@ -1,4 +1,4 @@
-import type { ExperienceItem } from '../types';
+import type { ExperienceItem } from './types';
 
 export const experience: ExperienceItem[] = [
   {

@@ -1,6 +1,6 @@
 import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { render } from '../dist-ssr/entry-prerender.js';
-const pages = JSON.parse(await readFile('src/data/seo.json', 'utf8'));
+const pages = JSON.parse(await readFile('src/content/seo.json', 'utf8'));
 const origin = 'https://www.matheusdemeis.com';
 const template = await readFile('dist/index.html', 'utf8');
 const escape = value => value.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);

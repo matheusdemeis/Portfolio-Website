@@ -1,4 +1,4 @@
-import { showcaseImages } from '../lib/projectImages';
+import { showcaseImages } from './assets';
 
 // Editorial order is independent of project dates and detail-page narratives.
 export const featuredProjects = [

@@ -80,3 +80,32 @@ export interface ExperienceItem {
   impacts: string[];
   tech: string[];
 }
+
+export interface StudyDecision { title: string; problem: string; decision: string; value: string }
+
+/** Semantic snapshot of the original rendered copy, with presentation removed. */
+export interface ContentNode {
+  tag: string;
+  text?: string;
+  attributes: Partial<Record<string, string>>;
+  children: ContentNode[];
+}
+
+export interface LegacyDocument {
+  sourceCommit: string;
+  sourceRoute: string;
+  document: ContentNode;
+}
+
+export interface Profile {
+  name: string;
+  role: string;
+  location: string;
+  introduction: string;
+  summary: string;
+  aboutHeading: string;
+  about: string[];
+  contactIntroduction: string;
+  email: string | null;
+  resume: { kind: 'external-link'; url: string; localFile: string | null };
+}

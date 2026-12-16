@@ -1,5 +1,5 @@
-import { projectImages } from '../lib/projectImages';
-import type { Project } from '../types';
+import { projectImages } from './assets';
+import type { Project } from './types';
 
 const [
   tandemMock,

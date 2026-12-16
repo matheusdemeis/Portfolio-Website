@@ -1,7 +1,7 @@
-import type { Project } from '../types';
+import type { Project } from '../content/types';
 import ProjectMedia from './ProjectMedia';
 import { StudyChapter as Chapter, StudyClosing, StudyDecisions, StudyLink, StudyMetadata, StudyNavigation, StudyTopbar } from './CaseStudyParts';
-import { insurflowArchitecture, insurflowChapters, insurflowDecisions } from '../data/insurflowCaseStudy';
+import { insurflowArchitecture, insurflowChapters, insurflowDecisions } from '../content/insurflowCaseStudy';
 
 export default function InsurFlowCaseStudy({ project }: { project: Project }) {
   return <article className="vibe-study team-study insurflow-study">

@@ -32,3 +32,8 @@ test-results/
 docs/qa/phase-4/*.json
 docs/portfolio-phase-*-report.md
 
+
+# Private recovery artifacts (may contain local environment values)
+.local-backups/
+.env.*
+!.env.example

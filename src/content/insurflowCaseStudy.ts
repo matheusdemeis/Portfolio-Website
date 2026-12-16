@@ -1,4 +1,4 @@
-import type { StudyDecision } from '../components/CaseStudyParts';
+import type { StudyDecision } from './types';
 // Current repository evidence describes team implementation, not individual authorship.
 export const insurflowChapters: [string, string][] = [
   ['context', 'Business context'], ['workflow', 'Product workflow'], ['role', 'My role'],

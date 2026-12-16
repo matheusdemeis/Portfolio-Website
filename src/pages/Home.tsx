@@ -4,8 +4,8 @@ import Contact from '../components/Contact';
 import Experience from '../components/Experience';
 import ProjectsCompact from '../components/ProjectsCompact';
 import Section from '../components/Section';
-import { projects } from '../data/projects';
-import { experience } from '../data/experience';
+import { projects } from '../content/projects';
+import { experience } from '../content/experience';
 
 export default function Home() {
   return (

@@ -1,0 +1,20 @@
+{
+  "name": "Matheus Demeis",
+  "role": "Full-Stack Developer",
+  "location": "São Paulo, Brazil",
+  "introduction": "Full-Stack Developer building thoughtful digital products.",
+  "summary": "I turn complex ideas into practical web applications, connecting product decisions and interface design with backend logic and real-world integrations.",
+  "aboutHeading": "Thoughtful software. Shared ownership.",
+  "about": [
+    "I’m a full-stack developer from Brazil, based in São Paulo. I completed the Full-Stack Web Development diploma at the British Columbia Institute of Technology (BCIT) in Canada, where I built applications across the frontend and backend.",
+    "I’m interested in how technology and product decisions come together to solve everyday problems. My work spans a personal music-discovery project, a collaborative childcare scheduling capstone, and professional SaaS development for insurance advisors.",
+    "These projects have taught me to think beyond individual features: understand the problem, work through tradeoffs with teammates, and take responsibility for how the pieces fit together. I value clear communication, thoughtful feedback, and improving the work through each iteration."
+  ],
+  "contactIntroduction": "Explore my code, connect on LinkedIn, or take a look at my resume.",
+  "email": null,
+  "resume": {
+    "kind": "external-link",
+    "url": "https://drive.google.com/file/d/1BGYW_WSx6KrvkthyuJC-yIj5DQ9Ma_WU/view?usp=sharing",
+    "localFile": null
+  }
+}

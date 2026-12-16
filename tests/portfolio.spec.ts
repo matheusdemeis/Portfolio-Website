@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-import metadata from '../src/data/seo.json' with { type: 'json' };
+import metadata from '../src/content/seo.json' with { type: 'json' };
 import { mkdir } from 'node:fs/promises';
 const widths = [320, 375, 390, 768, 1024, 1440];
 

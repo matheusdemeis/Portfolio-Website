@@ -1,5 +1,5 @@
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
-import { socialLinks } from '../data/socialLinks';
+import { socialLinks } from '../content/socialLinks';
 
 export default function Hero() {
   return (

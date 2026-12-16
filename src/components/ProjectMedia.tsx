@@ -1,5 +1,5 @@
 import { useCallback, useState } from 'react';
-import imageSources from '../data/imageSources.json';
+import imageSources from '../content/imageSources.json';
 
 interface ProjectMediaProps { src: string; alt: string; caption: string; featured?: boolean }
 

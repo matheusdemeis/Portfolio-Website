@@ -1,10 +1,10 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight, ArrowRight } from 'lucide-react';
-import type { Project } from '../types';
+import type { Project } from '../content/types';
 import ProjectMedia from './ProjectMedia';
-import { showcaseImages } from '../lib/projectImages';
-import { vibeplayDecisions, vibeplayJourney } from '../data/vibeplayCaseStudy';
+import { showcaseImages } from '../content/assets';
+import { vibeplayDecisions, vibeplayJourney } from '../content/vibeplayCaseStudy';
 
 const contents = [
   ['idea', 'The idea'], ['experience', 'Experience'], ['architecture', 'Architecture'],

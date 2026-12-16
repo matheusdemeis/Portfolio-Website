@@ -1,4 +1,4 @@
-import type { StudyDecision } from '../components/CaseStudyParts';
+import type { StudyDecision } from './types';
 // Source snapshot and attribution boundaries: docs/portfolio-phase-3b-report.md.
 export const tandemChapters: [string, string][] = [
   ['problem', 'The problem'], ['discovery', 'Discovery'], ['solution', 'The product'],

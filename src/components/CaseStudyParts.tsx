@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
-import type { Project } from '../types';
+import type { Project } from '../content/types';
 
 export interface StudyDecision { title: string; problem: string; decision: string; value: string }
 export function StudyLink({ href, children }: { href: string; children: ReactNode }) {

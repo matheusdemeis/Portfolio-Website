@@ -14,7 +14,7 @@ for (const name of (await readdir(directory)).filter(name => name.endsWith('.png
   }
   manifest[`/images/projects/${name}`] = { width, height, srcSet: variants.join(', ') };
 }
-await writeFile('src/data/imageSources.json', JSON.stringify(manifest, null, 2) + '\n');
+await writeFile('src/content/imageSources.json', JSON.stringify(manifest, null, 2) + '\n');
 await sharp('public/favicon.png').resize(32, 32).png().toFile('public/favicon-32.png');
 await sharp('public/favicon.png').resize(180, 180).png().toFile('public/apple-touch-icon.png');
 await mkdir('public/images/social', { recursive: true });
