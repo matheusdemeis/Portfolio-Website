@@ -1,6 +1,15 @@
 {
   "extends": "./tsconfig.json",
-  "compilerOptions": { "types": ["node"], "skipLibCheck": false },
-  "include": ["tests/**/*.ts", "playwright.config.ts"],
+  "compilerOptions": {
+    "types": [
+      "node"
+    ],
+    "skipLibCheck": false
+  },
+  "include": [
+    "tests/**/*.ts",
+    "tests/**/*.tsx",
+    "playwright.config.ts"
+  ],
   "references": []
 }

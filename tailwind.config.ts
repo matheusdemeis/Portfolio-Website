@@ -5,14 +5,7 @@ const config: Config = {
     './index.html',
     './src/**/*.{ts,tsx}',
   ],
-  theme: {
-    extend: {
-      colors: {
-        primary: '#CBB48A',
-        secondary: '#0C3A5D',
-      },
-    },
-  },
+  theme: { extend: {} },
   plugins: [],
 };
 
