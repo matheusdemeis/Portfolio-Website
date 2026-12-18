@@ -35,7 +35,7 @@ export function GameHud({ runtime, onRide, onExit }: { runtime: GameRuntime; onR
       <div className="game-actions">
         {import.meta.env.DEV && <button className="game-button game-button-quiet" aria-pressed={debug} onClick={() => runtime.store.getState().toggleDebug()}>Debug</button>}
         <button className="game-button" disabled={status === 'loading'} onClick={() => { runtime.store.getState().reset(); }}>Reset rider</button>
-        {active && <button className="game-button" onClick={() => runtime.store.getState().pause()}>Pause</button>}
+        <button className="game-button" disabled={!active} onClick={() => runtime.store.getState().pause()}>Pause</button>
       </div>
     </footer>
     {import.meta.env.DEV && debug && <output className="game-debug">x {telemetry.x.toFixed(1)} · y {telemetry.y.toFixed(1)} · z {telemetry.z.toFixed(1)}<br />60 Hz physics · {telemetry.progress}% of run</output>}

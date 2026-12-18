@@ -24,6 +24,11 @@ function Experience({ onExit }: { onExit: () => void }) {
     if (!surface.current) return;
     return bindGameplayInput(surface.current, runtime.input, () => runtime.store.getState().reset(), () => runtime.store.getState().pause());
   }, [runtime]);
+  useEffect(() => {
+    if (status !== 'loading') return;
+    const timeout = window.setTimeout(() => runtime.store.getState().fail(), 30000);
+    return () => window.clearTimeout(timeout);
+  }, [runtime, status]);
   if (status === 'error') return <Fallback onExit={onExit} />;
   const ride = () => { runtime.store.getState().start(); surface.current?.focus({ preventScroll: true }); };
   return <section className="game-experience" aria-label="Snowboarding prototype">

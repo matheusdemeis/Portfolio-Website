@@ -13,13 +13,13 @@ export class GameInput {
   }
   release(code: string) { this.held.delete(code); }
   clear() { this.held.clear(); this.jumpQueued = false; this.read(); }
+  private has(a: string, b: string) { return this.held.has(a) || this.held.has(b); }
   read(): MovementInput {
-    const has = (a: string, b: string) => this.held.has(a) || this.held.has(b);
     // The camera looks downhill along +Z: screen-left is world +X.
-    this.value.steer = Number(has('KeyA', 'ArrowLeft')) - Number(has('KeyD', 'ArrowRight'));
-    this.value.push = has('KeyW', 'ArrowUp');
-    this.value.slow = has('KeyS', 'ArrowDown');
-    this.value.brake = has('ShiftLeft', 'ShiftRight');
+    this.value.steer = Number(this.has('KeyA', 'ArrowLeft')) - Number(this.has('KeyD', 'ArrowRight'));
+    this.value.push = this.has('KeyW', 'ArrowUp');
+    this.value.slow = this.has('KeyS', 'ArrowDown');
+    this.value.brake = this.has('ShiftLeft', 'ShiftRight');
     this.value.jump = this.jumpQueued;
     this.jumpQueued = false;
     return this.value;
