@@ -2,7 +2,7 @@
 
 Matheus Demeis’s interactive 3D snowboarding portfolio, developed in the existing [Portfolio-Website repository](https://github.com/MatheusDemeis/Portfolio-Website). Inspired by Bruno Simon’s philosophy of playful exploration, with an original mountain setting and interaction design.
 
-**Phase 0 is the repository foundation.** There is no snowboard controller, terrain, physics scene, or gameplay yet. Development is on `off-piste`; the original portfolio remains on `main` and at [matheusdemeis.com](https://matheusdemeis.com).
+**Milestone 1 is the snowboarding proof of concept.** A deterministic snowy run, arcade controller, jump ramp, follow camera, and HTML HUD are implemented. No later milestone features are included. Development is on `off-piste`; the original portfolio remains on `main` and at [matheusdemeis.com](https://matheusdemeis.com).
 
 ## Local development
 
@@ -14,30 +14,34 @@ npm ci
 npm run dev -- --host 127.0.0.1
 ```
 
-No environment variables are required for the foundation. The original ignored `.env` and tracked `.env.example` are preserved. Never commit secrets; `VITE_` variables are public browser values.
+Open the local homepage, choose **Enter the mountain**, then **Start descent**. Use a desktop browser with WebGL 2 and a keyboard. W/↑ pushes, A/D or ←/→ carves, S/↓ slows, Shift brakes, Space jumps, R resets, and Escape pauses. Tab remains available for HTML controls; leaving the game surface or window pauses movement.
+
+No environment variables are required for the prototype. The original ignored `.env` and tracked `.env.example` are preserved. Never commit secrets; `VITE_` variables are public browser values.
 
 ```sh
 npm run check         # lint, all TypeScript checks, 3D bundle check, static build
 npm run preview       # inspect dist at http://127.0.0.1:4173
-npm test              # Chromium, Firefox, WebKit; build first
+npm run test:unit     # deterministic calculations, state, and real Rapier collisions
+npm test              # unit tests + browser tests; build first
 ```
 
-Install test browsers if needed with `npx playwright install`. `CHROME_PATH` optionally selects an existing Chrome executable. `npm run images` retains the original lossless image-generation workflow; it intentionally rewrites generated assets.
+Install test browsers if needed with `npx playwright install`. HTML route tests cover Chromium, Firefox, and WebKit; the WebGL acceptance suite targets Chromium. A working WebGL-capable browser is required for those tests. `CHROME_PATH` optionally selects an existing Chrome executable. `npm run images` retains the original lossless image-generation workflow; it intentionally rewrites generated assets.
 
 ## Stack and deployment
 
-React 18, strict TypeScript, Vite 8, Tailwind CSS 3, Three.js, React Three Fiber 8, Drei 9, Rapier 1, and Zustand 5. The 3D packages are installed and checked but not loaded by the foundation page.
+React 18, strict TypeScript, Vite 8, Tailwind CSS 3, Three.js, React Three Fiber 8, Drei 9, Rapier 1, and Zustand 5. The 3D packages load only after entering the mountain. Physics runs at a fixed 60 Hz; the rider is visually interpolated, and the HUD updates at 10 Hz. No external art assets, backend services, or new dependencies were needed for Milestone 1.
 
 Vite is retained because the existing static app and deployment suit this experience. Next.js App Router would require a framework migration without a present server-rendering or backend requirement. See [the architecture decision](docs/ARCHITECTURE.md).
 
-The build still produces `dist/index.html`, three existing project pages, `404.html`, `robots.txt`, and `sitemap.xml`. `vercel.json`, `public/_redirects`, canonical URLs, the GitHub remote, and environment files retain their original settings. Do not deploy this development placeholder or change the domain. No pushes, deployments, or production merges were performed in Phase 0.
+The build still produces `dist/index.html`, three existing project pages, `404.html`, `robots.txt`, and `sitemap.xml`. `vercel.json`, `public/_redirects`, canonical URLs, the GitHub remote, and environment files retain their original settings. Do not deploy this development prototype or change the domain. No pushes, deployments, or production merges were performed for Phase 0 or Milestone 1.
 
 ## Project guide
 
 - [Roadmap and milestone acceptance](docs/ROADMAP.md)
 - [Architecture and dependency compatibility](docs/ARCHITECTURE.md)
-- [Gameplay direction — planned only](docs/GAMEPLAY.md)
+- [Controls, physics parameters, and gameplay limitations](docs/GAMEPLAY.md)
 - [Content inventory and factual boundaries](docs/CONTENT.md)
+- [Milestone 1 implementation and verification](docs/MILESTONE-1.md)
 - [Phase 0 audit, verification, and recovery](docs/PHASE-0-AUDIT.md)
 - [Agent working instructions](AGENTS.md)
 
