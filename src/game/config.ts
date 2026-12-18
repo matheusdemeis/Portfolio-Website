@@ -38,7 +38,7 @@ export const TERRAIN = {
   rideHalfWidth: 35,
   finishZ: 214,
   endZ: 250,
-  ramp: { x: 0, startZ: 112, peakZ: 122, endZ: 126, halfWidth: 4, height: 2.6 },
+  ramp: { x: 0, startZ: 116, peakZ: 122, endZ: 126, halfWidth: 4, height: 2.6 },
 } as const;
 
 export const PLAYER_CLEARANCE = GAME.colliderHalfHeight + GAME.colliderRadius;

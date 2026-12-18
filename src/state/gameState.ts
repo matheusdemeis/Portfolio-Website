@@ -26,5 +26,9 @@ export const createGameStore = () => createStore<GameState>((set, get) => ({
   },
   fail: () => set({ status: 'error' }),
   toggleDebug: () => set(state => ({ debug: !state.debug })),
-  publish: telemetry => set({ telemetry }),
+  publish: telemetry => {
+    const previous = get().telemetry;
+    if (previous.speed === telemetry.speed && previous.grounded === telemetry.grounded && previous.progress === telemetry.progress && previous.x === telemetry.x && previous.y === telemetry.y && previous.z === telemetry.z) return;
+    set({ telemetry });
+  },
 }));

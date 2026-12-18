@@ -57,10 +57,9 @@ export class SnowboardController {
     const actual = Math.hypot(movement.x, movement.z);
     // Remove momentum blocked by a trunk or boundary; do not build speed against walls.
     if (requested > 0.001 && actual < requested * 0.8) {
-      const ratio = actual / requested;
-      this.motion.speed *= ratio;
-      this.motion.vx *= ratio;
-      this.motion.vz *= ratio;
+      this.motion.speed = Math.min(this.motion.speed, actual / GAME.step);
+      this.motion.vx = movement.x / GAME.step;
+      this.motion.vz = movement.z / GAME.step;
     }
     this.position.x += movement.x;
     this.position.y += movement.y;
