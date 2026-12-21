@@ -1,4 +1,5 @@
 import { ArrowUpRight } from 'lucide-react';
+import Monogram from '../components/Monogram';
 import ThemeToggle from '../components/ThemeToggle';
 import Hero from '../components/Hero';
 import About from '../components/About';
@@ -12,7 +13,7 @@ export default function Home() {
     <div className="homepage">
       <a className="skip-link" href="#projects">Skip to projects</a>
       <header className="site-header">
-        <a className="wordmark" href="#intro-heading" aria-label="Matheus Demeis introduction">Matheus Demeis<span>.</span></a>
+        <a className="wordmark" href="#intro-heading" aria-label="Matheus Demeis introduction"><Monogram /></a>
         <div className="header-actions">
         <nav aria-label="Main navigation">
           <a href="#projects">Work</a>

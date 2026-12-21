@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 40" fill="none">
+  <title>Matheus Demeis monogram</title>
+  <g id="monogram" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M5 31V9L17 25L29 9V31M29 9H32C39 9 43 13 43 20S39 31 32 31H29"/>
+  </g>
+</svg>
