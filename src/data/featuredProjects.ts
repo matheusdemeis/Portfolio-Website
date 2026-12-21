@@ -5,7 +5,7 @@ export const featuredProjects = [
   },
   {
     slug: 'InsurFlow',
-    description: 'Financial needs analysis and documentation, brought together for insurance advisors.',
+    description: 'AI-assisted life insurance planning, financial modeling, and application workflows for Canadians.',
   },
   {
     slug: 'VibePlay',

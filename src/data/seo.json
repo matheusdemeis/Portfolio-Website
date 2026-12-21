@@ -19,7 +19,7 @@
   },
   "/projects/InsurFlow": {
     "title": "InsurFlow | Matheus Demeis",
-    "description": "Professional SaaS engineering at Vero Ventures: contributing to financial needs analysis and documentation workflows within a five-person engineering team.",
+    "description": "AI-assisted life insurance planning for Canada: financial needs analysis, coverage modeling, and guided applications. Full-stack development at Vero Ventures.",
     "image": "/images/projects/insurflow-intake.png",
     "imageAlt": "InsurFlow demo intake with sample information"
   }

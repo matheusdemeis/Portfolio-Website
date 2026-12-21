@@ -176,9 +176,9 @@ export const projects: Project[] = [
     slug: 'InsurFlow',
     logo: insurflowLogo,
     images: [...insurflowImages],
-    title: 'InsurFlow, AI-Enabled InsurTech SaaS',
+    title: 'InsurFlow — AI-Assisted Life Insurance Planning',
     description:
-      'An InsurTech SaaS platform designed to help insurance advisors move financial needs analysis and documentation beyond spreadsheets. At Vero Ventures, I contributed to its architecture and core features as part of a five-person engineering team.',
+      'An AI-assisted InsurTech platform for the Canadian market, combining financial needs analysis, interactive coverage modeling, product recommendations, and documentation in a guided application workflow. At Vero Ventures, I contributed to architecture and core features as part of a five-person engineering team.',
     tags: [
       'Next.js',
       'TypeScript',
@@ -193,7 +193,7 @@ export const projects: Project[] = [
     liveUrl: 'https://insurflow.biz/',
     brand: {
       name: 'InsurFlow',
-      tone: 'Modern, professional, data-driven InsurTech platform focused on advisor productivity',
+      tone: 'Financial decision support and workflow automation for Canadian life insurance planning',
       accent: '#38BDF8',
     },
     timeline: '16 weeks',
@@ -201,9 +201,9 @@ export const projects: Project[] = [
     year: '2026',
     rationale: [
       'Built as a greenfield InsurTech SaaS to modernize legacy spreadsheet-based financial analysis workflows used by life insurance advisors.',
-      'Focused on designing a scalable, configurable platform capable of supporting advisors globally while maintaining strong UX and performance.',
-      'Emphasized real-world product development practices including customer discovery, market validation, and agile iteration.',
-      'Demonstrated the ability to architect complex financial modeling logic while maintaining clean, modern infrastructure.',
+      'Connects client intake, financial modeling, product suitability, and documentation in a Canadian life insurance workflow.',
+      'Supports clearer planning decisions by making coverage gaps, financial assumptions, and affordability visible.',
+      'Separates financial calculations from AI-assisted explanations, with provider matching behind a mock integration boundary.',
     ],
     visuals: [],
   },

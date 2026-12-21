@@ -35,3 +35,9 @@ Changes are committed locally in focused commits for the original redesign, Type
 The latest refinement removes project images from the homepage, keeping three balanced text columns on desktop and a compact divided list on mobile. Project screenshots and their assets remain available in the case studies.
 
 For the text-only homepage refinement, lint, application type checking, and the production build pass. All 12 targeted Chromium checks pass, covering six homepage widths, navigation, image fallbacks on project pages, enlarged text, theme persistence, and accessibility in both themes. Desktop and mobile review screenshots have been refreshed.
+
+## InsurFlow content refinement
+
+Updated the homepage summary, project data, case-study narrative, and SEO description using the supplied product information. The copy now positions InsurFlow as Canadian life insurance decision support and workflow automation, covering intake, interactive coverage modeling, product suitability, actuarial assumptions, documentation previews, and application guidance. Existing personal contributions, team attribution, stack, routes, screenshots, and styling are preserved. Demonstrated implementation remains distinct from planned live provider integrations.
+
+Lint, application type checking, and the production build pass. All 12 targeted Chromium checks pass, including InsurFlow at six viewport widths, prerendered metadata, navigation, and light/dark accessibility. Reviewed the updated case-study presentation and refreshed the affected screenshots.
