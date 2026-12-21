@@ -7,6 +7,7 @@ import reactRefresh from 'eslint-plugin-react-refresh';
 export default tseslint.config(
   { ignores: ['dist/**', 'dist-ssr/**', 'node_modules/**', 'playwright-report/**', 'test-results/**'] },
   js.configs.recommended,
+  { files: ['public/theme.js'], languageOptions: { globals: globals.browser } },
   { files: ['**/*.{ts,tsx}'], extends: [tseslint.configs.recommended] },
   { files: ['src/**/*.{ts,tsx}'], languageOptions: { globals: globals.browser },
     plugins: { 'react-hooks': reactHooks, 'react-refresh': reactRefresh },

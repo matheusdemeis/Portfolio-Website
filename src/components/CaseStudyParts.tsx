@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
+import ThemeToggle from './ThemeToggle';
 import type { Project } from '../types';
 
 export interface StudyDecision { title: string; problem: string; decision: string; value: string }
@@ -8,7 +9,7 @@ export function StudyLink({ href, children }: { href: string; children: ReactNod
   return <a className="text-action" href={href} target="_blank" rel="noopener noreferrer">{children}<ArrowUpRight size={16} aria-hidden="true" /></a>;
 }
 export function StudyTopbar({ label }: { label: string }) {
-  return <div className="vibe-topbar"><Link className="text-action" to="/"><ArrowLeft size={16} aria-hidden="true" />Back to portfolio</Link><p className="eyebrow">{label}</p></div>;
+  return <div className="vibe-topbar"><Link className="text-action" to="/"><ArrowLeft size={16} aria-hidden="true" />Back to portfolio</Link><div className="header-actions"><p className="eyebrow">{label}</p><ThemeToggle /></div></div>;
 }
 export function StudyMetadata({ items }: { items: [string, string][] }) {
   return <dl className="study-metadata">{items.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>;

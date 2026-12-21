@@ -1,3 +1,4 @@
+import ThemeToggle from './ThemeToggle';
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight, ArrowRight } from 'lucide-react';
@@ -22,7 +23,7 @@ export default function VibePlayCaseStudy({ project }: { project: Project }) {
   const source = `${project.link}/blob/main/docs/phase-6-release-readiness.md`;
   return (
     <article className="vibe-study">
-      <div className="vibe-topbar"><Link to="/" className="text-action"><ArrowLeft size={16} aria-hidden="true" />Back to Portfolio</Link><span className="eyebrow">Product case study / 2026</span></div>
+      <div className="vibe-topbar"><Link to="/" className="text-action"><ArrowLeft size={16} aria-hidden="true" />Back to Portfolio</Link><span className="eyebrow">Product case study / 2026</span><ThemeToggle /></div>
       <header className="vibe-hero">
         <p className="eyebrow">Personal project · Full-Stack Developer</p>
         <h1>VibePlay<span>.</span></h1>

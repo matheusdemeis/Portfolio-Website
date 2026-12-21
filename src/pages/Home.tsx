@@ -1,4 +1,5 @@
 import { ArrowUpRight } from 'lucide-react';
+import ThemeToggle from '../components/ThemeToggle';
 import Hero from '../components/Hero';
 import About from '../components/About';
 import ProjectsCompact from '../components/ProjectsCompact';
@@ -12,11 +13,14 @@ export default function Home() {
       <a className="skip-link" href="#projects">Skip to projects</a>
       <header className="site-header">
         <a className="wordmark" href="#intro-heading" aria-label="Matheus Demeis introduction">Matheus Demeis<span>.</span></a>
+        <div className="header-actions">
         <nav aria-label="Main navigation">
           <a href="#projects">Work</a>
           <a href="#about">About</a>
           <a href={socialLinks[2].href} target="_blank" rel="noopener noreferrer">Resume <ArrowUpRight size={13} aria-hidden="true" /></a>
         </nav>
+        <ThemeToggle />
+        </div>
       </header>
       <Hero />
       <Section id="projects" title="Selected work"><ProjectsCompact projects={projects} /></Section>
