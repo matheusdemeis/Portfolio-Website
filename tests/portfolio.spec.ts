@@ -39,8 +39,8 @@ for (const [path, meta] of Object.entries(metadata)) {
         expect(scan.violations).toEqual([]);
         if (info.project.name === 'chromium') {
           await page.evaluate(() => { if (document.activeElement instanceof HTMLElement) document.activeElement.blur(); scrollTo(0, 0); });
-          await mkdir('docs/screenshots/phase-4', { recursive: true });
-          await page.screenshot({ path: `docs/screenshots/phase-4/${path.split('/').pop() || 'home'}-${width}.png`, fullPage: true });
+          await mkdir('docs/screenshots/redesign', { recursive: true });
+          await page.screenshot({ path: `docs/screenshots/redesign/${path.split('/').pop() || 'home'}-${width}.png`, fullPage: true });
         }
       }
       await page.reload();
@@ -80,7 +80,7 @@ test('primary navigation, focus, history, anchors, and media fallback', async ({
   // Safari on macOS uses Option-Tab for links unless full keyboard access is enabled.
   const tab = info.project.name === 'webkit' && process.platform === 'darwin' ? 'Alt+Tab' : 'Tab';
   await page.goto('/');
-  await expect(page.locator('.project-identity h3')).toHaveText(['VibePlay', 'Tandem', 'InsurFlow']);
+  await expect(page.locator('.project-identity h3')).toHaveText(['Tandem', 'InsurFlow', 'VibePlay']);
   await page.keyboard.press(tab);
   await expect(page.locator('.skip-link')).toBeFocused();
   await page.keyboard.press('Enter');
@@ -98,7 +98,7 @@ test('primary navigation, focus, history, anchors, and media fallback', async ({
   await page.locator('a.project-detail-link').first().click();
   await expect(page.locator('main h1')).toBeFocused();
   await page.goBack(); await expect(page.locator('main h1')).toBeFocused();
-  await page.goForward(); await expect(page).toHaveTitle(metadata['/projects/VibePlay'].title);
+  await page.goForward(); await expect(page).toHaveTitle(metadata['/projects/tandem'].title);
   await page.goto('/projects'); await expect(page).toHaveURL('http://127.0.0.1:4173/');
   for (const path of Object.keys(metadata)) {
     await page.route('**/images/projects/**', route => route.abort());

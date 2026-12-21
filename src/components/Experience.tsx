@@ -1,36 +1,17 @@
-import type { ReactElement } from 'react';
 import type { ExperienceItem } from '../types';
 
-interface ExperienceProps {
-  items: ExperienceItem[];
-}
-
-export default function Experience({ items }: ExperienceProps): ReactElement {
+export default function Experience({ items }: { items: ExperienceItem[] }) {
   return (
-    <div className="experience-list">
-      {items.map((item) => (
-        <article
-          key={item.id}
-          className="experience-entry"
-        >
-          <p className="text-sm tracking-[0.12em] text-stone-400">{item.year}</p>
+    <ul id="experience" className="experience-list" aria-label="Experience and education">
+      {items.map(item => (
+        <li key={item.id} className="experience-entry">
           <div>
-            <h3 className="text-xl font-medium text-white">{item.role}</h3>
-            <p className="mt-2 text-sm leading-relaxed text-primary">{item.title} · {item.timeline}</p>
-            <ul className="mt-3 space-y-2 text-sm leading-relaxed text-stone-300">
-              {item.impacts.map((impact) => (
-                <li key={impact} className="flex gap-2">
-                  <span className="mt-[0.5rem] h-1 w-1 rounded-full bg-primary" aria-hidden="true" />
-                  <span>{impact}</span>
-                </li>
-              ))}
-            </ul>
-            <p className="mt-3 text-xs leading-relaxed tracking-[0.04em] text-stone-400">
-              Tech: {item.tech.join(' · ')}
-            </p>
+            <h3>{item.title.includes('BCIT') ? 'BCIT' : item.title}</h3>
+            <p>{item.role.replace(' Diploma', '')}</p>
           </div>
-        </article>
+          <span>{item.year.replace('-', '–')}</span>
+        </li>
       ))}
-    </div>
+    </ul>
   );
 }

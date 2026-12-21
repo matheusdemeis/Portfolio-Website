@@ -9,7 +9,7 @@ import RouteEffects from './components/RouteEffects';
 export default function App(): ReactElement {
   const { pathname } = useLocation();
   return (
-    <div className="min-h-screen bg-[#10151c] text-white">
+    <div className="site-shell">
       {pathname !== '/' && <a className="skip-link" href="#main-content">Skip to content</a>}
       <main id="main-content" tabIndex={-1}>
         <Routes>
