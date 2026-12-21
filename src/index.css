@@ -50,7 +50,6 @@ body { margin: 0; min-width: 280px; }
 .project-detail-link:hover .project-explore svg { transform: translate(2px, -2px); }
 .about-layout { display: grid; grid-template-columns: 1.1fr 1fr; gap: 100px; }
 .about-copy > p { max-width: 510px; color: #62645d; font-size: 15px; line-height: 1.85; }
-#about > .social-links { margin-top: 14px; }
 .experience-entry { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 0 0 18px; }
 .experience-entry + .experience-entry { padding-top: 18px; border-top: 1px solid #d9d8d0; }
 .experience-entry h3 { font-size: 14px; font-weight: 500; }
@@ -94,7 +93,6 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 2px s
   .home-section { margin-bottom: 44px; }
   .section-heading { padding: 20px 0 22px; }
   .about-layout { grid-template-columns: 1fr; gap: 28px; }
-  #about > .social-links { margin-top: 16px; }
   .experience-entry { flex-wrap: wrap; gap: 8px 16px; }
   .site-footer { margin-left: 20px; margin-right: 20px; flex-wrap: wrap; gap: 8px; }
 }

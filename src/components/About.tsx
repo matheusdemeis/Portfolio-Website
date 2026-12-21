@@ -1,5 +1,4 @@
 import Section from './Section';
-import SocialLinks from './SocialLinks';
 import Experience from './Experience';
 import { experience } from '../data/experience';
 
@@ -12,7 +11,6 @@ export default function About() {
         </div>
         <Experience items={experience} />
       </div>
-      <SocialLinks label="Contact and professional links" />
     </Section>
   );
 }
